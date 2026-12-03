@@ -1,0 +1,4 @@
+faker
+faker_vehicle
+openpyxl
+oracledb
